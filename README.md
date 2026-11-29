@@ -1,4 +1,9 @@
-### Hi there 👋
+## Hi, I'm Louis 👋
+
+I build small, useful websites on my own:
+
+- **[XYCalc](https://xycalc.com)**: free UK-first calculators, charts and tools, from loan repayments to roof pitch and invoices
+- **[Snapa](https://snapa.page)**: a simple link-in-bio and one-page site builder for small businesses
 
 <!--
 **Lsorrell93/Lsorrell93** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
